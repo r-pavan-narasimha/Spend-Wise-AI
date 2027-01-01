@@ -1,6 +1,6 @@
 # SpendWise AI
 
-EnCode 2027 · Spend It Right · Local prototype
+EnCode 2027 · Spend It Right · [Live prototype](https://spend-wise-ai.onrender.com/) · [GitHub](https://github.com/r-pavan-narasimha/Spend-Wise-AI)
 
 ## Run the application
 
@@ -54,10 +54,6 @@ Training uses only NumPy and the included CSV. The optional benchmark downloads 
 - metrics.json records 1,384 test rows. Model MAE was 16,928 views versus 22,701 for the three-post average. Coverage was 82.73%. The initial three-day experiment had only 47 training rows. We revised the horizon and split after exploratory analysis. These are exploratory results, without external validation.
 - On 100 test rows sampled with seed 27, SmolLM2 selected one of five shuffled estimates from 0.25 to 2 times the mean. It received the same three counts. Its MAE was 26,359.05 versus 13,580.52 for our model and 22,094.68 for the recent mean. The comparison only applies to this constrained small language model.
 - Replay uses 214 channels with a later observed post and sufficient history. catalog.json contains inputs and scores. outcomes.json contains actual next observations isolated from the web app. Prices in thousands of rupees equal round(55 + min(245, sqrt(subscribers)/7)). Subscriber counts may be later snapshots. Both methods share prices, budget and pool. The follower baseline takes the largest subscriber count that still fits. The planner recorded 2,535,413 views versus 119,544 in one open-pool replay. One creator delivered 62% of the planner total. Availability selection, limited calibration and outliers constrain interpretation.
-
-## Local submission status
-
-The ZIP contains this runnable source, anonymized data, model, evidence, five-page PDF and two-minute captioned silent demo. No GitHub repository or public deployment was created. The contest requires accessible links before submission. Do not present localhost as a public URL.
 
 ## Sensitivity analysis
 

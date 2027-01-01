@@ -1,0 +1,12 @@
+SpendWise AI | EnCode 2027 | Spend It Right
+
+Live prototype
+https://spend-wise-ai.onrender.com/
+
+GitHub repository
+https://github.com/r-pavan-narasimha/Spend-Wise-AI
+
+Deployed source
+https://github.com/r-pavan-narasimha/Spend-Wise-AI/tree/32ff3a4892c53e9d03679034d957347ad4df9e67/SpendWiseAI/Final/SpendWiseAI
+
+The free instance can take a minute or more to wake up. Try Sunscreen launch, Why C049?, then Cut to 6 lakh and avoid risk.

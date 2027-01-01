@@ -1,5 +1,14 @@
-SpendWise AI | EnCode Round 1 | Local review copy
+SpendWise AI | EnCode 2027 | Spend It Right
 
-Extract the full archive. Open SpendWiseAI/README.md for setup and evaluation. On the prepared Windows machine run SpendWiseAI/Start.cmd and visit http://127.0.0.1:8187.
+Live prototype
+https://spend-wise-ai.onrender.com/
 
-The PDF and captioned MP4 are at the archive root. No external publication was authorized. GitHub and hosted prototype URLs remain required before submission.
+GitHub repository
+https://github.com/r-pavan-narasimha/Spend-Wise-AI
+
+Deployed source
+https://github.com/r-pavan-narasimha/Spend-Wise-AI/tree/32ff3a4892c53e9d03679034d957347ad4df9e67/SpendWiseAI/Final/SpendWiseAI
+
+The free instance can take a minute or more to wake up. Try Sunscreen launch, Why C049?, then Cut to 6 lakh and avoid risk.
+
+See SpendWiseAI/README.md for local setup and evaluation. The full submission is in Downloads/SpendWiseAI-EnCode-2027.zip
