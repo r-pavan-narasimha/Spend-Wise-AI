@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>SpendWise AI · Campaign planner</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f2;color:#152f29;font:15px/1.5 "Segoe UI",sans-serif}header,main{width:min(1130px,93%);margin:auto}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:21px 0;border-bottom:1px solid #d8dfda}strong{font-size:21px;letter-spacing:-.8px}i{background:#c4f583;color:#19382c;padding:4px 10px;border-radius:10px;font-style:normal;margin-right:8px}small,.muted{color:#586b64;font-size:13px}button,textarea{font:inherit;color:inherit}button{border:1px solid #d4ddd7;background:white;border-radius:9px;padding:8px 14px;cursor:pointer;font-weight:600;font-size:14px}button:hover{border-color:#43885c;background:#e5f8d6;color:#14342a}.primary{color:white;background:#164f40;border-color:#164f40;padding:12px 21px}button:disabled{opacity:.5;cursor:wait}
+h1,h2,p{margin:0}h1{font-size:clamp(38px,5.5vw,75px);letter-spacing:-.058em;line-height:1.07;font-weight:600;margin:20px auto}h2{font-size:26px;letter-spacing:-1px}#intro{max-width:820px;margin:10vh auto 32px;text-align:center}em{font:italic 1.06em Georgia;color:#317958}label,.tag{font-size:11px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase}form{max-width:820px;margin:auto;background:white;border-radius:20px;border:1px solid #d5ded6;padding:18px;box-shadow:0 8px 30px #18322a09}textarea{resize:vertical;border:0;width:100%;background:transparent;font-size:19px;padding:8px}textarea:focus{outline:2px solid #a8dabf}#examples{text-align:center;margin:17px auto}#examples button{margin:4px}footer{text-align:center;margin:28px auto;font-size:13px;color:#586b64}#error{color:#9a361d;text-align:center}
+.live form{max-width:none;border-radius:12px;margin:15px auto;display:flex;align-items:center;padding:9px 14px}.live textarea{height:48px;font-size:16px}.live form small{display:none}.live form button{white-space:nowrap}.live #intro,.live #examples{display:none}
+.summary{background:#143b32;color:white;border-radius:18px;padding:23px 28px;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:24px;margin:14px 0}.summary b{display:block;font-size:32px;letter-spacing:-1px}.summary small{color:#b7d4c9}.summary label{color:#c1f589}.bar{background:#496459;border-radius:6px;height:6px;margin-top:9px}.bar div{height:100%;background:#c1f589;border-radius:6px}
+.box{background:white;border:1px solid #dce3de;border-radius:15px;margin:14px 0;overflow:auto}.notice{background:#e0efdf;padding:14px 20px;border-radius:12px;margin-bottom:13px}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:13px 17px;border-bottom:1px solid #e8eee9}th{font-size:12px;background:#edf1ed;color:#55685e}td button{font-size:12px;padding:5px 10px}.flag{color:#984c17;background:#fff1dc;padding:4px 8px;border-radius:7px}summary{padding:14px 18px;cursor:pointer;font-weight:600}.top{margin-top:18px}#detail{margin-top:10px;color:#314e42}.approved{background:#c4f583;padding:12px}.hide{display:none}
+@media(max-width:680px){.summary{grid-template-columns:1fr;gap:12px}.summary b{font-size:24px}.live form{display:block}header small{display:none}#intro{margin-top:45px}td,th{padding:10px}}
+@media print{button,form,details,footer,#examples{display:none!important}.summary{color:black;background:white}.summary *{color:black!important}.box{overflow:visible}td,th{padding:4px;font-size:11px}}
+</style>
+<header><strong><i>↗</i> SpendWise AI</strong><small>YouTube &nbsp; / &nbsp; Historical replay &nbsp; · &nbsp; 03 Dec 2024</small><div><button onclick="restore()">Saved plan</button> <button onclick="location.reload()">＋ New brief</button></div></header>
+<main><section id="intro"><span class="tag">Creator campaign planner</span><h1>Where should your<br>campaign <em>budget go?</em></h1><p>Tell me what you’re launching, who it’s for and how much you can spend.</p></section>
+<form><textarea aria-label="Campaign brief or revision" maxlength="500" required rows="3" placeholder="We’re launching sunscreen for college students with ₹10 lakh for awareness."></textarea><div class="row"><small>Planning for views &nbsp; · &nbsp; Default budget ₹10 lakh</small><button class="primary" id="send">Build my plan &nbsp; ↗</button></div></form><p id="error" role="alert"></p>
+<div id="examples"><button onclick="ask('Launch sunscreen for college students with ₹10 lakh for awareness')">☀ Sunscreen launch</button><button onclick="ask('Promote gaming headphones for ₹8 lakh')">Gaming headphones</button><button onclick="ask('Fitness campaign with ₹5 lakh')">Fitness campaign</button></div>
+<section id="result" aria-live="polite"></section>
+<footer>Simulated fees · One post per channel · Category fit only. Audience age, location and sales are unverified.</footer></main>
+<script>
+const $=s=>document.querySelector(s), fmt=n=>n.toLocaleString('en-IN'), money=n=>'₹'+fmt(n)
+let historyList=[],plan,busy=false
+const input=$('textarea')
+$('form').onsubmit=e=>{e.preventDefault();ask(input.value)}
+input.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();ask(input.value)}}
+async function ask(text,undo=false){
+ if(busy||!text.trim())return
+ busy=true;$('#send').disabled=true;$('#error').textContent='Working…'
+ const messages=undo?historyList.slice(0,-1):historyList.concat(text)
+ try{
+ let res=await fetch('/plan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages})})
+ let data=await res.json()
+ if(!res.ok)throw Error(typeof data.detail==='string'?data.detail:'Start a new brief after 30 turns.')
+ let prev=plan;plan=data;historyList=messages;input.value='';$('#error').textContent='';draw(prev)
+ }catch(e){$('#error').textContent=e.message}finally{busy=false;$('#send').disabled=false}
+}
+function table(rows,chosen){return '<table><tr><th>Channel</th><th>Fee · simulated</th><th>Day 2 views</th><th>80% target range</th><th>Trend weight</th><th>Audit</th><th>Decision</th></tr>'+rows.map(p=>`<tr><td><b>${p.id}</b> · ${p.topic}</td><td>${money(p.cost)}</td><td><b>${fmt(p.pred)}</b></td><td>${fmt(p.low)} – ${fmt(p.high)}</td><td>${p.trend>0?'+':''}${p.trend}%</td><td>${p.flag?'<span class="flag">Review</span>':'Stable'}</td><td><button onclick="ask('Why ${p.id}?')">Why?</button> <button onclick="ask('${chosen?'Remove':'Include'} ${p.id}')">${chosen?'Remove':'Include'}</button></td></tr>`).join('')+'</table>'}
+function draw(prev,saved=false){
+ const p=plan
+ document.body.className='live';input.placeholder='Try “Cut to ₹6 lakh and avoid risk” or “Why not C049?”';$('#send').textContent='Update plan ↗'
+ $('#result').innerHTML=`<div class="row top"><div><span class="tag">${p.language} · ${p.mode} policy</span><h2>${p.theme} campaign</h2><small id="brief"></small></div><div>${historyList.length>1?'<button onclick="ask(\'undo\',true)">Undo</button>':''} <button onclick="window.print()">Print / PDF</button> ${saved?'<b class="approved">✓ Approved locally</b>':p.picks.length?'<button class="primary" onclick="approve()">Approve plan ✓</button>':''}</div></div>
+ <div class="summary"><div><label>Allocated</label><b>${money(p.spend)}</b><small>of ${money(p.budget)} · ${money(p.budget-p.spend)} left</small><div class="bar"><div style="width:${100*p.spend/p.budget}%"></div></div></div><div><label>Projected day 2 views</label><b>${fmt(p.total)}</b><small>${prev?fmt(p.total-prev.total)+' vs previous plan':'Sum of post forecasts'}</small></div><div><label>Cost per 1,000 views</label><b>${p.total?money(Math.round(1000*p.spend/p.total)):'—'}</b><small>${p.picks.length} posts · ${p.other.length} alternatives</small></div></div>
+ <div class="notice">${p.reason}<div id="detail" hidden></div></div>
+ <div class="row"><b>Recommended allocation</b><div><button onclick="ask('Balanced')">Balanced</button> <button onclick="ask('Safe')">Avoid risk</button> <button onclick="ask('Aggressive')">Maximize views</button></div></div>
+ <div class="box">${table(p.picks,true)}</div><details class="box"><summary>Compare alternatives · ${p.other.length}</summary>${table(p.other,false)}</details>
+ <details class="box"><summary>Evidence and assumptions · ${p.topics.join(' / ')}</summary><div style="padding:0 20px 16px">Influencer Intel predicts from three prior day 2 counts. The test range covered 82.73% of later posts. Trend Scout caps category median momentum at ±10%. Campaign Auditor flags a spread over 5×. Balanced reduces flagged scores by 35%. Safe excludes them and blends the low and central forecasts. Aggressive ignores flags. Fees follow subscriber tiers. Day 2 starts from first observation.<p>Pinned: ${p.pins.join(', ')||'none'} · Excluded: ${p.blocked.join(', ')||'none'}</p></div></details>`
+ $('#brief').textContent=historyList[0]
+ let id=historyList.at(-1).match(/C\d{3}/i)?.[0].toUpperCase(),r=p.picks.concat(p.other).find(x=>x.id===id)
+ if(r){$('#detail').hidden=false;$('#detail').textContent=r.id+' · Prior views: '+r.history.map(fmt).join(' → ')+' · Category weight '+r.trend+'% · '+(r.flag?'Check volatility before booking.':'No volatility flag.')}
+ window.scrollTo(0,0)
+}
+function approve(){localStorage.setItem('sw-approved',JSON.stringify({historyList,plan}));draw(null,true)}
+function restore(){let s=JSON.parse(localStorage.getItem('sw-approved'));if(!s){$('#error').textContent='No plan approved in this browser yet.';return}historyList=s.historyList;plan=s.plan;draw(null,true)}
+</script></html>
+

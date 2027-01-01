@@ -1,0 +1,3426 @@
+[
+  {
+    "id": "C001",
+    "topic": "News",
+    "history": [
+      21,
+      458,
+      68
+    ],
+    "subs": 39800,
+    "cost": 83000,
+    "flag": true,
+    "pred": 122,
+    "low": 16,
+    "high": 914,
+    "trend": -10
+  },
+  {
+    "id": "C002",
+    "topic": "Gaming",
+    "history": [
+      15467,
+      6615,
+      7834
+    ],
+    "subs": 138000,
+    "cost": 108000,
+    "flag": false,
+    "pred": 5962,
+    "low": 800,
+    "high": 44399,
+    "trend": -5
+  },
+  {
+    "id": "C003",
+    "topic": "Community",
+    "history": [
+      4216,
+      660,
+      7131
+    ],
+    "subs": 233000,
+    "cost": 124000,
+    "flag": true,
+    "pred": 2216,
+    "low": 297,
+    "high": 16506,
+    "trend": -10
+  },
+  {
+    "id": "C004",
+    "topic": "Gaming",
+    "history": [
+      10068,
+      42166,
+      38843
+    ],
+    "subs": 1570000,
+    "cost": 234000,
+    "flag": false,
+    "pred": 12499,
+    "low": 1678,
+    "high": 93073,
+    "trend": -5
+  },
+  {
+    "id": "C005",
+    "topic": "Entertainment",
+    "history": [
+      10783,
+      5392,
+      13816
+    ],
+    "subs": 4980000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 5923,
+    "low": 795,
+    "high": 44110,
+    "trend": -10
+  },
+  {
+    "id": "C006",
+    "topic": "Gaming",
+    "history": [
+      293969,
+      219176,
+      138599
+    ],
+    "subs": 5190000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 71743,
+    "low": 9634,
+    "high": 534213,
+    "trend": -5
+  },
+  {
+    "id": "C007",
+    "topic": "Sports",
+    "history": [
+      603,
+      409,
+      32
+    ],
+    "subs": 393000,
+    "cost": 145000,
+    "flag": true,
+    "pred": 238,
+    "low": 31,
+    "high": 1782,
+    "trend": 5
+  },
+  {
+    "id": "C008",
+    "topic": "Tech",
+    "history": [
+      268,
+      85,
+      621
+    ],
+    "subs": 285000,
+    "cost": 131000,
+    "flag": true,
+    "pred": 314,
+    "low": 41,
+    "high": 2343,
+    "trend": 10
+  },
+  {
+    "id": "C009",
+    "topic": "Entertainment",
+    "history": [
+      2273,
+      852,
+      511
+    ],
+    "subs": 666000,
+    "cost": 172000,
+    "flag": false,
+    "pred": 963,
+    "low": 128,
+    "high": 7176,
+    "trend": -10
+  },
+  {
+    "id": "C010",
+    "topic": "News",
+    "history": [
+      458,
+      1075,
+      264
+    ],
+    "subs": 2790000,
+    "cost": 294000,
+    "flag": false,
+    "pred": 531,
+    "low": 70,
+    "high": 3959,
+    "trend": -10
+  },
+  {
+    "id": "C011",
+    "topic": "Entertainment",
+    "history": [
+      3135,
+      423,
+      2926
+    ],
+    "subs": 340000,
+    "cost": 138000,
+    "flag": true,
+    "pred": 1411,
+    "low": 189,
+    "high": 10514,
+    "trend": -10
+  },
+  {
+    "id": "C012",
+    "topic": "News",
+    "history": [
+      45397,
+      66576,
+      84495
+    ],
+    "subs": 839000,
+    "cost": 186000,
+    "flag": false,
+    "pred": 27484,
+    "low": 3690,
+    "high": 204656,
+    "trend": -10
+  },
+  {
+    "id": "C013",
+    "topic": "News",
+    "history": [
+      435,
+      304,
+      3627
+    ],
+    "subs": 608000,
+    "cost": 166000,
+    "flag": true,
+    "pred": 833,
+    "low": 111,
+    "high": 6206,
+    "trend": -10
+  },
+  {
+    "id": "C014",
+    "topic": "Lifestyle",
+    "history": [
+      34373,
+      808,
+      2162
+    ],
+    "subs": 220000,
+    "cost": 122000,
+    "flag": true,
+    "pred": 3146,
+    "low": 422,
+    "high": 23431,
+    "trend": 10
+  },
+  {
+    "id": "C015",
+    "topic": "Gaming",
+    "history": [
+      5882,
+      2748,
+      5671
+    ],
+    "subs": 401000,
+    "cost": 145000,
+    "flag": false,
+    "pred": 3279,
+    "low": 440,
+    "high": 24423,
+    "trend": -5
+  },
+  {
+    "id": "C016",
+    "topic": "News",
+    "history": [
+      3885,
+      3219,
+      2900
+    ],
+    "subs": 595000,
+    "cost": 165000,
+    "flag": false,
+    "pred": 2536,
+    "low": 340,
+    "high": 18893,
+    "trend": -10
+  },
+  {
+    "id": "C017",
+    "topic": "Gaming",
+    "history": [
+      1348,
+      3269,
+      1693
+    ],
+    "subs": 96100,
+    "cost": 99000,
+    "flag": false,
+    "pred": 1612,
+    "low": 216,
+    "high": 12013,
+    "trend": -5
+  },
+  {
+    "id": "C018",
+    "topic": "Music",
+    "history": [
+      1613,
+      417,
+      730
+    ],
+    "subs": 311000,
+    "cost": 135000,
+    "flag": false,
+    "pred": 813,
+    "low": 108,
+    "high": 6060,
+    "trend": -10
+  },
+  {
+    "id": "C019",
+    "topic": "Sports",
+    "history": [
+      8629,
+      8190,
+      10460
+    ],
+    "subs": 263000,
+    "cost": 128000,
+    "flag": false,
+    "pred": 5753,
+    "low": 772,
+    "high": 42843,
+    "trend": 5
+  },
+  {
+    "id": "C020",
+    "topic": "Gaming",
+    "history": [
+      4563,
+      2540,
+      2143
+    ],
+    "subs": 350000,
+    "cost": 140000,
+    "flag": false,
+    "pred": 2307,
+    "low": 309,
+    "high": 17188,
+    "trend": -5
+  },
+  {
+    "id": "C021",
+    "topic": "Film",
+    "history": [
+      254,
+      98,
+      118
+    ],
+    "subs": 870000,
+    "cost": 188000,
+    "flag": false,
+    "pred": 203,
+    "low": 26,
+    "high": 1521,
+    "trend": 10
+  },
+  {
+    "id": "C022",
+    "topic": "Lifestyle",
+    "history": [
+      7461,
+      2220,
+      26012
+    ],
+    "subs": 138000,
+    "cost": 108000,
+    "flag": true,
+    "pred": 5152,
+    "low": 691,
+    "high": 38369,
+    "trend": 10
+  },
+  {
+    "id": "C023",
+    "topic": "Gaming",
+    "history": [
+      61620,
+      47661,
+      31742
+    ],
+    "subs": 102000,
+    "cost": 101000,
+    "flag": false,
+    "pred": 20941,
+    "low": 2812,
+    "high": 155939,
+    "trend": -5
+  },
+  {
+    "id": "C024",
+    "topic": "Sports",
+    "history": [
+      88761,
+      102481,
+      66285
+    ],
+    "subs": 3090000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 34487,
+    "low": 4631,
+    "high": 256802,
+    "trend": 5
+  },
+  {
+    "id": "C025",
+    "topic": "Music",
+    "history": [
+      1139,
+      69,
+      610
+    ],
+    "subs": 34400,
+    "cost": 81000,
+    "flag": true,
+    "pred": 439,
+    "low": 58,
+    "high": 3272,
+    "trend": -10
+  },
+  {
+    "id": "C026",
+    "topic": "Gaming",
+    "history": [
+      36439,
+      94310,
+      44269
+    ],
+    "subs": 934000,
+    "cost": 193000,
+    "flag": false,
+    "pred": 23514,
+    "low": 3157,
+    "high": 175093,
+    "trend": -5
+  },
+  {
+    "id": "C027",
+    "topic": "Gaming",
+    "history": [
+      4062,
+      2087,
+      6294
+    ],
+    "subs": 198000,
+    "cost": 119000,
+    "flag": false,
+    "pred": 2860,
+    "low": 383,
+    "high": 21299,
+    "trend": -5
+  },
+  {
+    "id": "C028",
+    "topic": "News",
+    "history": [
+      2,
+      2,
+      3
+    ],
+    "subs": 69400,
+    "cost": 93000,
+    "flag": false,
+    "pred": 8,
+    "low": 0,
+    "high": 69,
+    "trend": -10
+  },
+  {
+    "id": "C029",
+    "topic": "Film",
+    "history": [
+      1121,
+      2213,
+      4885
+    ],
+    "subs": 3900000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 1869,
+    "low": 250,
+    "high": 13921,
+    "trend": 10
+  },
+  {
+    "id": "C030",
+    "topic": "Film",
+    "history": [
+      255543,
+      596594,
+      332739
+    ],
+    "subs": 9170000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 113100,
+    "low": 15188,
+    "high": 842162,
+    "trend": 10
+  },
+  {
+    "id": "C031",
+    "topic": "Education",
+    "history": [
+      0,
+      9906,
+      9895
+    ],
+    "subs": 612000,
+    "cost": 167000,
+    "flag": true,
+    "pred": 350,
+    "low": 46,
+    "high": 2611,
+    "trend": 10
+  },
+  {
+    "id": "C032",
+    "topic": "Education",
+    "history": [
+      11175,
+      4821,
+      13214
+    ],
+    "subs": 4510000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 5729,
+    "low": 768,
+    "high": 42663,
+    "trend": 10
+  },
+  {
+    "id": "C033",
+    "topic": "Music",
+    "history": [
+      13153,
+      36706,
+      10413
+    ],
+    "subs": 44100000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 9287,
+    "low": 1246,
+    "high": 69162,
+    "trend": -10
+  },
+  {
+    "id": "C034",
+    "topic": "Gaming",
+    "history": [
+      5,
+      2,
+      1
+    ],
+    "subs": 20100,
+    "cost": 75000,
+    "flag": false,
+    "pred": 8,
+    "low": 0,
+    "high": 69,
+    "trend": -5
+  },
+  {
+    "id": "C035",
+    "topic": "Comedy",
+    "history": [
+      429,
+      496,
+      488
+    ],
+    "subs": 118000,
+    "cost": 104000,
+    "flag": false,
+    "pred": 518,
+    "low": 69,
+    "high": 3864,
+    "trend": -10
+  },
+  {
+    "id": "C036",
+    "topic": "Music",
+    "history": [
+      252,
+      225,
+      182
+    ],
+    "subs": 61700,
+    "cost": 90000,
+    "flag": false,
+    "pred": 278,
+    "low": 36,
+    "high": 2075,
+    "trend": -10
+  },
+  {
+    "id": "C037",
+    "topic": "Music",
+    "history": [
+      9,
+      30,
+      417
+    ],
+    "subs": 261000,
+    "cost": 128000,
+    "flag": true,
+    "pred": 86,
+    "low": 11,
+    "high": 647,
+    "trend": -10
+  },
+  {
+    "id": "C038",
+    "topic": "News",
+    "history": [
+      183,
+      58,
+      96
+    ],
+    "subs": 168000,
+    "cost": 114000,
+    "flag": false,
+    "pred": 153,
+    "low": 20,
+    "high": 1145,
+    "trend": -10
+  },
+  {
+    "id": "C039",
+    "topic": "Entertainment",
+    "history": [
+      486,
+      3109,
+      937
+    ],
+    "subs": 948000,
+    "cost": 194000,
+    "flag": true,
+    "pred": 998,
+    "low": 133,
+    "high": 7440,
+    "trend": -10
+  },
+  {
+    "id": "C040",
+    "topic": "Entertainment",
+    "history": [
+      705,
+      620,
+      756
+    ],
+    "subs": 2070000,
+    "cost": 261000,
+    "flag": false,
+    "pred": 714,
+    "low": 95,
+    "high": 5325,
+    "trend": -10
+  },
+  {
+    "id": "C041",
+    "topic": "Education",
+    "history": [
+      4172,
+      3690,
+      5962
+    ],
+    "subs": 3740000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 3289,
+    "low": 441,
+    "high": 24499,
+    "trend": 10
+  },
+  {
+    "id": "C042",
+    "topic": "Entertainment",
+    "history": [
+      2414,
+      181313,
+      1448
+    ],
+    "subs": 4840000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 4854,
+    "low": 651,
+    "high": 36148,
+    "trend": -10
+  },
+  {
+    "id": "C043",
+    "topic": "News",
+    "history": [
+      22962,
+      2915,
+      1142
+    ],
+    "subs": 1030000,
+    "cost": 200000,
+    "flag": true,
+    "pred": 3150,
+    "low": 422,
+    "high": 23463,
+    "trend": -10
+  },
+  {
+    "id": "C044",
+    "topic": "News",
+    "history": [
+      1048,
+      2809,
+      9674
+    ],
+    "subs": 1640000,
+    "cost": 238000,
+    "flag": true,
+    "pred": 2350,
+    "low": 315,
+    "high": 17504,
+    "trend": -10
+  },
+  {
+    "id": "C045",
+    "topic": "Education",
+    "history": [
+      828,
+      496,
+      599
+    ],
+    "subs": 140000,
+    "cost": 108000,
+    "flag": false,
+    "pred": 664,
+    "low": 88,
+    "high": 4953,
+    "trend": 10
+  },
+  {
+    "id": "C046",
+    "topic": "Pets",
+    "history": [
+      0,
+      11,
+      19
+    ],
+    "subs": 16800,
+    "cost": 74000,
+    "flag": true,
+    "pred": 13,
+    "low": 1,
+    "high": 105,
+    "trend": -10
+  },
+  {
+    "id": "C047",
+    "topic": "Sports",
+    "history": [
+      362,
+      67,
+      2730
+    ],
+    "subs": 1600000,
+    "cost": 236000,
+    "flag": true,
+    "pred": 493,
+    "low": 65,
+    "high": 3678,
+    "trend": 5
+  },
+  {
+    "id": "C048",
+    "topic": "Music",
+    "history": [
+      20,
+      17,
+      76
+    ],
+    "subs": 83100,
+    "cost": 96000,
+    "flag": false,
+    "pred": 58,
+    "low": 7,
+    "high": 439,
+    "trend": -10
+  },
+  {
+    "id": "C049",
+    "topic": "Lifestyle",
+    "history": [
+      103452,
+      14039,
+      15626
+    ],
+    "subs": 8020000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 15170,
+    "low": 2036,
+    "high": 112965,
+    "trend": 10
+  },
+  {
+    "id": "C050",
+    "topic": "Lifestyle",
+    "history": [
+      7519,
+      12163,
+      6268
+    ],
+    "subs": 1540000,
+    "cost": 232000,
+    "flag": false,
+    "pred": 5244,
+    "low": 703,
+    "high": 39055,
+    "trend": 10
+  },
+  {
+    "id": "C051",
+    "topic": "Music",
+    "history": [
+      3438,
+      1954,
+      1001
+    ],
+    "subs": 6410000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 1588,
+    "low": 212,
+    "high": 11833,
+    "trend": -10
+  },
+  {
+    "id": "C052",
+    "topic": "Autos",
+    "history": [
+      8521,
+      1604,
+      6695
+    ],
+    "subs": 412000,
+    "cost": 147000,
+    "flag": true,
+    "pred": 3314,
+    "low": 444,
+    "high": 24686,
+    "trend": -10
+  },
+  {
+    "id": "C053",
+    "topic": "Lifestyle",
+    "history": [
+      57,
+      40,
+      169
+    ],
+    "subs": 667000,
+    "cost": 172000,
+    "flag": false,
+    "pred": 119,
+    "low": 15,
+    "high": 891,
+    "trend": 10
+  },
+  {
+    "id": "C054",
+    "topic": "Entertainment",
+    "history": [
+      6739,
+      7849,
+      2662
+    ],
+    "subs": 129000,
+    "cost": 106000,
+    "flag": false,
+    "pred": 3511,
+    "low": 471,
+    "high": 26147,
+    "trend": -10
+  },
+  {
+    "id": "C055",
+    "topic": "News",
+    "history": [
+      23599,
+      3074,
+      2216
+    ],
+    "subs": 8210000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 3943,
+    "low": 529,
+    "high": 29366,
+    "trend": -10
+  },
+  {
+    "id": "C056",
+    "topic": "Entertainment",
+    "history": [
+      0,
+      0,
+      78
+    ],
+    "subs": 245000,
+    "cost": 126000,
+    "flag": true,
+    "pred": 12,
+    "low": 1,
+    "high": 95,
+    "trend": -10
+  },
+  {
+    "id": "C057",
+    "topic": "Education",
+    "history": [
+      28,
+      64,
+      26
+    ],
+    "subs": 46700,
+    "cost": 86000,
+    "flag": false,
+    "pred": 64,
+    "low": 8,
+    "high": 483,
+    "trend": 10
+  },
+  {
+    "id": "C058",
+    "topic": "Gaming",
+    "history": [
+      252,
+      187,
+      782
+    ],
+    "subs": 42800,
+    "cost": 85000,
+    "flag": false,
+    "pred": 406,
+    "low": 54,
+    "high": 3031,
+    "trend": -5
+  },
+  {
+    "id": "C059",
+    "topic": "Education",
+    "history": [
+      1033,
+      1059,
+      1160
+    ],
+    "subs": 1220000,
+    "cost": 213000,
+    "flag": false,
+    "pred": 1026,
+    "low": 137,
+    "high": 7645,
+    "trend": 10
+  },
+  {
+    "id": "C060",
+    "topic": "Gaming",
+    "history": [
+      1830,
+      3280,
+      1232
+    ],
+    "subs": 3230000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 1601,
+    "low": 214,
+    "high": 11929,
+    "trend": -5
+  },
+  {
+    "id": "C061",
+    "topic": "Sports",
+    "history": [
+      20461,
+      26533,
+      33573
+    ],
+    "subs": 486000,
+    "cost": 155000,
+    "flag": false,
+    "pred": 13537,
+    "low": 1817,
+    "high": 100807,
+    "trend": 5
+  },
+  {
+    "id": "C062",
+    "topic": "Education",
+    "history": [
+      9688,
+      13398,
+      12451
+    ],
+    "subs": 3340000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 6985,
+    "low": 937,
+    "high": 52017,
+    "trend": 10
+  },
+  {
+    "id": "C063",
+    "topic": "News",
+    "history": [
+      244,
+      409,
+      21
+    ],
+    "subs": 416000,
+    "cost": 147000,
+    "flag": true,
+    "pred": 164,
+    "low": 21,
+    "high": 1229,
+    "trend": -10
+  },
+  {
+    "id": "C064",
+    "topic": "Sports",
+    "history": [
+      1201,
+      670,
+      2100
+    ],
+    "subs": 68500,
+    "cost": 92000,
+    "flag": false,
+    "pred": 1128,
+    "low": 151,
+    "high": 8404,
+    "trend": 5
+  },
+  {
+    "id": "C065",
+    "topic": "Lifestyle",
+    "history": [
+      158839,
+      200317,
+      111770
+    ],
+    "subs": 11200000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 55453,
+    "low": 7446,
+    "high": 412913,
+    "trend": 10
+  },
+  {
+    "id": "C066",
+    "topic": "Gaming",
+    "history": [
+      1492,
+      1075,
+      1664
+    ],
+    "subs": 514000,
+    "cost": 157000,
+    "flag": false,
+    "pred": 1259,
+    "low": 168,
+    "high": 9383,
+    "trend": -5
+  },
+  {
+    "id": "C067",
+    "topic": "Autos",
+    "history": [
+      10162,
+      99622,
+      68003
+    ],
+    "subs": 792000,
+    "cost": 182000,
+    "flag": true,
+    "pred": 17846,
+    "low": 2396,
+    "high": 132892,
+    "trend": -10
+  },
+  {
+    "id": "C068",
+    "topic": "Style",
+    "history": [
+      9257,
+      2707,
+      24143
+    ],
+    "subs": 35200,
+    "cost": 82000,
+    "flag": true,
+    "pred": 5608,
+    "low": 752,
+    "high": 41761,
+    "trend": -4
+  },
+  {
+    "id": "C069",
+    "topic": "Education",
+    "history": [
+      21722,
+      8773,
+      38007
+    ],
+    "subs": 308000,
+    "cost": 134000,
+    "flag": false,
+    "pred": 10830,
+    "low": 1454,
+    "high": 80649,
+    "trend": 10
+  },
+  {
+    "id": "C070",
+    "topic": "Gaming",
+    "history": [
+      3993,
+      3429,
+      16369
+    ],
+    "subs": 285000,
+    "cost": 131000,
+    "flag": false,
+    "pred": 4297,
+    "low": 576,
+    "high": 32003,
+    "trend": -5
+  },
+  {
+    "id": "C071",
+    "topic": "Gaming",
+    "history": [
+      13,
+      44,
+      49
+    ],
+    "subs": 58900,
+    "cost": 90000,
+    "flag": false,
+    "pred": 55,
+    "low": 6,
+    "high": 415,
+    "trend": -5
+  },
+  {
+    "id": "C072",
+    "topic": "Entertainment",
+    "history": [
+      353,
+      897,
+      1943
+    ],
+    "subs": 188000,
+    "cost": 117000,
+    "flag": true,
+    "pred": 826,
+    "low": 110,
+    "high": 6160,
+    "trend": -10
+  },
+  {
+    "id": "C073",
+    "topic": "Entertainment",
+    "history": [
+      365,
+      336,
+      270
+    ],
+    "subs": 302000,
+    "cost": 134000,
+    "flag": false,
+    "pred": 380,
+    "low": 50,
+    "high": 2837,
+    "trend": -10
+  },
+  {
+    "id": "C074",
+    "topic": "Autos",
+    "history": [
+      657,
+      1383,
+      1002
+    ],
+    "subs": 721000,
+    "cost": 176000,
+    "flag": false,
+    "pred": 913,
+    "low": 122,
+    "high": 6808,
+    "trend": -10
+  },
+  {
+    "id": "C075",
+    "topic": "Entertainment",
+    "history": [
+      619,
+      1749,
+      7152
+    ],
+    "subs": 96500,
+    "cost": 99000,
+    "flag": true,
+    "pred": 1656,
+    "low": 222,
+    "high": 12340,
+    "trend": -10
+  },
+  {
+    "id": "C076",
+    "topic": "Education",
+    "history": [
+      8757,
+      35965,
+      17981
+    ],
+    "subs": 8360000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 9472,
+    "low": 1271,
+    "high": 70539,
+    "trend": 10
+  },
+  {
+    "id": "C077",
+    "topic": "Entertainment",
+    "history": [
+      71,
+      430,
+      133
+    ],
+    "subs": 166000,
+    "cost": 113000,
+    "flag": true,
+    "pred": 206,
+    "low": 27,
+    "high": 1541,
+    "trend": -10
+  },
+  {
+    "id": "C078",
+    "topic": "Music",
+    "history": [
+      2625,
+      11740,
+      9756
+    ],
+    "subs": 1410000,
+    "cost": 225000,
+    "flag": false,
+    "pred": 4233,
+    "low": 568,
+    "high": 31524,
+    "trend": -10
+  },
+  {
+    "id": "C079",
+    "topic": "Entertainment",
+    "history": [
+      88265,
+      3445,
+      26430
+    ],
+    "subs": 8080000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 11442,
+    "low": 1536,
+    "high": 85206,
+    "trend": -10
+  },
+  {
+    "id": "C080",
+    "topic": "Gaming",
+    "history": [
+      76,
+      334,
+      274
+    ],
+    "subs": 41500,
+    "cost": 84000,
+    "flag": false,
+    "pred": 237,
+    "low": 31,
+    "high": 1774,
+    "trend": -5
+  },
+  {
+    "id": "C081",
+    "topic": "Entertainment",
+    "history": [
+      12914,
+      97118,
+      349505
+    ],
+    "subs": 1460000,
+    "cost": 228000,
+    "flag": true,
+    "pred": 30493,
+    "low": 4094,
+    "high": 227060,
+    "trend": -10
+  },
+  {
+    "id": "C082",
+    "topic": "Autos",
+    "history": [
+      3507,
+      1524,
+      1655
+    ],
+    "subs": 1170000,
+    "cost": 210000,
+    "flag": false,
+    "pred": 1766,
+    "low": 236,
+    "high": 13159,
+    "trend": -10
+  },
+  {
+    "id": "C083",
+    "topic": "Entertainment",
+    "history": [
+      1641,
+      456,
+      175
+    ],
+    "subs": 1000000,
+    "cost": 198000,
+    "flag": true,
+    "pred": 552,
+    "low": 73,
+    "high": 4119,
+    "trend": -10
+  },
+  {
+    "id": "C084",
+    "topic": "Education",
+    "history": [
+      706,
+      6382,
+      1393
+    ],
+    "subs": 195000,
+    "cost": 118000,
+    "flag": true,
+    "pred": 1480,
+    "low": 198,
+    "high": 11026,
+    "trend": 10
+  },
+  {
+    "id": "C085",
+    "topic": "Lifestyle",
+    "history": [
+      1969,
+      2670,
+      2335
+    ],
+    "subs": 272000,
+    "cost": 130000,
+    "flag": false,
+    "pred": 1872,
+    "low": 251,
+    "high": 13948,
+    "trend": 10
+  },
+  {
+    "id": "C086",
+    "topic": "News",
+    "history": [
+      53728,
+      1171,
+      1406
+    ],
+    "subs": 1100000,
+    "cost": 205000,
+    "flag": true,
+    "pred": 3549,
+    "low": 476,
+    "high": 26434,
+    "trend": -10
+  },
+  {
+    "id": "C087",
+    "topic": "Entertainment",
+    "history": [
+      496,
+      5358,
+      307
+    ],
+    "subs": 266000,
+    "cost": 129000,
+    "flag": true,
+    "pred": 843,
+    "low": 112,
+    "high": 6286,
+    "trend": -10
+  },
+  {
+    "id": "C088",
+    "topic": "Sports",
+    "history": [
+      5006,
+      4756,
+      3292
+    ],
+    "subs": 281000,
+    "cost": 131000,
+    "flag": false,
+    "pred": 3080,
+    "low": 413,
+    "high": 22940,
+    "trend": 5
+  },
+  {
+    "id": "C089",
+    "topic": "Comedy",
+    "history": [
+      4588,
+      1593,
+      12675
+    ],
+    "subs": 2050000,
+    "cost": 260000,
+    "flag": true,
+    "pred": 3378,
+    "low": 453,
+    "high": 25156,
+    "trend": -10
+  },
+  {
+    "id": "C090",
+    "topic": "News",
+    "history": [
+      250,
+      110,
+      725
+    ],
+    "subs": 1570000,
+    "cost": 234000,
+    "flag": true,
+    "pred": 345,
+    "low": 45,
+    "high": 2577,
+    "trend": -10
+  },
+  {
+    "id": "C091",
+    "topic": "Sports",
+    "history": [
+      2814,
+      2921,
+      37215
+    ],
+    "subs": 244000,
+    "cost": 126000,
+    "flag": true,
+    "pred": 4792,
+    "low": 643,
+    "high": 35688,
+    "trend": 5
+  },
+  {
+    "id": "C092",
+    "topic": "Gaming",
+    "history": [
+      25,
+      30,
+      56
+    ],
+    "subs": 34600,
+    "cost": 82000,
+    "flag": false,
+    "pred": 64,
+    "low": 8,
+    "high": 484,
+    "trend": -5
+  },
+  {
+    "id": "C093",
+    "topic": "Entertainment",
+    "history": [
+      1097,
+      5154,
+      2274
+    ],
+    "subs": 6140000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 1823,
+    "low": 244,
+    "high": 13579,
+    "trend": -10
+  },
+  {
+    "id": "C094",
+    "topic": "Sports",
+    "history": [
+      124059,
+      31298,
+      19420
+    ],
+    "subs": 1680000,
+    "cost": 240000,
+    "flag": true,
+    "pred": 20298,
+    "low": 2725,
+    "high": 151144,
+    "trend": 5
+  },
+  {
+    "id": "C095",
+    "topic": "Gaming",
+    "history": [
+      371,
+      2306,
+      233
+    ],
+    "subs": 114000,
+    "cost": 103000,
+    "flag": true,
+    "pred": 584,
+    "low": 78,
+    "high": 4357,
+    "trend": -5
+  },
+  {
+    "id": "C096",
+    "topic": "Entertainment",
+    "history": [
+      0,
+      1342,
+      243
+    ],
+    "subs": 225000,
+    "cost": 123000,
+    "flag": true,
+    "pred": 83,
+    "low": 10,
+    "high": 626,
+    "trend": -10
+  },
+  {
+    "id": "C097",
+    "topic": "Education",
+    "history": [
+      12,
+      13,
+      478
+    ],
+    "subs": 29800,
+    "cost": 80000,
+    "flag": true,
+    "pred": 83,
+    "low": 10,
+    "high": 621,
+    "trend": 10
+  },
+  {
+    "id": "C098",
+    "topic": "News",
+    "history": [
+      457,
+      510,
+      422
+    ],
+    "subs": 27000,
+    "cost": 78000,
+    "flag": false,
+    "pred": 511,
+    "low": 68,
+    "high": 3808,
+    "trend": -10
+  },
+  {
+    "id": "C099",
+    "topic": "Gaming",
+    "history": [
+      2426,
+      3422,
+      2384
+    ],
+    "subs": 4110000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 2133,
+    "low": 286,
+    "high": 15889,
+    "trend": -5
+  },
+  {
+    "id": "C100",
+    "topic": "News",
+    "history": [
+      415,
+      137,
+      151
+    ],
+    "subs": 207000,
+    "cost": 120000,
+    "flag": false,
+    "pred": 273,
+    "low": 36,
+    "high": 2041,
+    "trend": -10
+  },
+  {
+    "id": "C101",
+    "topic": "Gaming",
+    "history": [
+      6092,
+      7155,
+      5020
+    ],
+    "subs": 393000,
+    "cost": 145000,
+    "flag": false,
+    "pred": 4072,
+    "low": 546,
+    "high": 30326,
+    "trend": -5
+  },
+  {
+    "id": "C102",
+    "topic": "Education",
+    "history": [
+      59,
+      410,
+      408
+    ],
+    "subs": 213000,
+    "cost": 121000,
+    "flag": true,
+    "pred": 255,
+    "low": 33,
+    "high": 1908,
+    "trend": 10
+  },
+  {
+    "id": "C103",
+    "topic": "Gaming",
+    "history": [
+      9697,
+      1926,
+      12226
+    ],
+    "subs": 27500,
+    "cost": 79000,
+    "flag": true,
+    "pred": 4248,
+    "low": 570,
+    "high": 31634,
+    "trend": -5
+  },
+  {
+    "id": "C104",
+    "topic": "Entertainment",
+    "history": [
+      7222,
+      2363,
+      1177
+    ],
+    "subs": 1350000,
+    "cost": 221000,
+    "flag": true,
+    "pred": 2163,
+    "low": 290,
+    "high": 16112,
+    "trend": -10
+  },
+  {
+    "id": "C105",
+    "topic": "News",
+    "history": [
+      283012,
+      3290,
+      8736
+    ],
+    "subs": 518000,
+    "cost": 158000,
+    "flag": true,
+    "pred": 12066,
+    "low": 1620,
+    "high": 89851,
+    "trend": -10
+  },
+  {
+    "id": "C106",
+    "topic": "Film",
+    "history": [
+      2042,
+      2573,
+      550
+    ],
+    "subs": 3510000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 1208,
+    "low": 161,
+    "high": 9000,
+    "trend": 10
+  },
+  {
+    "id": "C107",
+    "topic": "Gaming",
+    "history": [
+      5275,
+      5432,
+      7853
+    ],
+    "subs": 52400,
+    "cost": 88000,
+    "flag": false,
+    "pred": 4183,
+    "low": 561,
+    "high": 31153,
+    "trend": -5
+  },
+  {
+    "id": "C108",
+    "topic": "Music",
+    "history": [
+      198,
+      170,
+      222
+    ],
+    "subs": 31600,
+    "cost": 80000,
+    "flag": false,
+    "pred": 257,
+    "low": 34,
+    "high": 1921,
+    "trend": -10
+  },
+  {
+    "id": "C109",
+    "topic": "Education",
+    "history": [
+      4386,
+      3634,
+      1550
+    ],
+    "subs": 1170000,
+    "cost": 210000,
+    "flag": false,
+    "pred": 2219,
+    "low": 297,
+    "high": 16531,
+    "trend": 10
+  },
+  {
+    "id": "C110",
+    "topic": "Film",
+    "history": [
+      7836,
+      7414,
+      20096
+    ],
+    "subs": 8700000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 6629,
+    "low": 889,
+    "high": 49370,
+    "trend": 10
+  },
+  {
+    "id": "C111",
+    "topic": "Sports",
+    "history": [
+      27196,
+      14976,
+      24855
+    ],
+    "subs": 1360000,
+    "cost": 222000,
+    "flag": false,
+    "pred": 11683,
+    "low": 1568,
+    "high": 86996,
+    "trend": 5
+  },
+  {
+    "id": "C112",
+    "topic": "Sports",
+    "history": [
+      155147,
+      26897,
+      18383
+    ],
+    "subs": 837000,
+    "cost": 186000,
+    "flag": true,
+    "pred": 20670,
+    "low": 2775,
+    "high": 153919,
+    "trend": 5
+  },
+  {
+    "id": "C113",
+    "topic": "Entertainment",
+    "history": [
+      20510,
+      5845,
+      47846
+    ],
+    "subs": 4800000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 10270,
+    "low": 1378,
+    "high": 76480,
+    "trend": -10
+  },
+  {
+    "id": "C114",
+    "topic": "Gaming",
+    "history": [
+      2480,
+      4389,
+      1506
+    ],
+    "subs": 296000,
+    "cost": 133000,
+    "flag": false,
+    "pred": 1978,
+    "low": 265,
+    "high": 14734,
+    "trend": -5
+  },
+  {
+    "id": "C115",
+    "topic": "Comedy",
+    "history": [
+      25335,
+      86314,
+      52632
+    ],
+    "subs": 2040000,
+    "cost": 259000,
+    "flag": false,
+    "pred": 21462,
+    "low": 2881,
+    "high": 159814,
+    "trend": -10
+  },
+  {
+    "id": "C116",
+    "topic": "Comedy",
+    "history": [
+      2548,
+      10805,
+      5069
+    ],
+    "subs": 468000,
+    "cost": 153000,
+    "flag": false,
+    "pred": 3482,
+    "low": 467,
+    "high": 25936,
+    "trend": -10
+  },
+  {
+    "id": "C117",
+    "topic": "Lifestyle",
+    "history": [
+      3903,
+      6578,
+      11020
+    ],
+    "subs": 685000,
+    "cost": 173000,
+    "flag": false,
+    "pred": 4376,
+    "low": 587,
+    "high": 32591,
+    "trend": 10
+  },
+  {
+    "id": "C118",
+    "topic": "Entertainment",
+    "history": [
+      22918,
+      204920,
+      48778
+    ],
+    "subs": 5960000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 25249,
+    "low": 3390,
+    "high": 188016,
+    "trend": -10
+  },
+  {
+    "id": "C119",
+    "topic": "Sports",
+    "history": [
+      3258,
+      4130,
+      3579
+    ],
+    "subs": 122000,
+    "cost": 105000,
+    "flag": false,
+    "pred": 2717,
+    "low": 364,
+    "high": 20235,
+    "trend": 5
+  },
+  {
+    "id": "C120",
+    "topic": "News",
+    "history": [
+      9746,
+      827,
+      4795
+    ],
+    "subs": 356000,
+    "cost": 140000,
+    "flag": true,
+    "pred": 2665,
+    "low": 357,
+    "high": 19853,
+    "trend": -10
+  },
+  {
+    "id": "C121",
+    "topic": "Sports",
+    "history": [
+      170,
+      239,
+      4874
+    ],
+    "subs": 69000,
+    "cost": 93000,
+    "flag": true,
+    "pred": 659,
+    "low": 88,
+    "high": 4916,
+    "trend": 5
+  },
+  {
+    "id": "C122",
+    "topic": "Entertainment",
+    "history": [
+      17271,
+      124232,
+      36192
+    ],
+    "subs": 1480000,
+    "cost": 229000,
+    "flag": true,
+    "pred": 18954,
+    "low": 2545,
+    "high": 141139,
+    "trend": -10
+  },
+  {
+    "id": "C123",
+    "topic": "Sports",
+    "history": [
+      559,
+      447,
+      376
+    ],
+    "subs": 82500,
+    "cost": 96000,
+    "flag": false,
+    "pred": 507,
+    "low": 67,
+    "high": 3779,
+    "trend": 5
+  },
+  {
+    "id": "C124",
+    "topic": "Film",
+    "history": [
+      45,
+      402,
+      2949
+    ],
+    "subs": 5020000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 420,
+    "low": 55,
+    "high": 3131,
+    "trend": 10
+  },
+  {
+    "id": "C125",
+    "topic": "Lifestyle",
+    "history": [
+      14982,
+      14925,
+      22950
+    ],
+    "subs": 2080000,
+    "cost": 261000,
+    "flag": false,
+    "pred": 9762,
+    "low": 1310,
+    "high": 72695,
+    "trend": 10
+  },
+  {
+    "id": "C126",
+    "topic": "Gaming",
+    "history": [
+      15965,
+      1344,
+      2380
+    ],
+    "subs": 49600,
+    "cost": 87000,
+    "flag": true,
+    "pred": 2934,
+    "low": 393,
+    "high": 21857,
+    "trend": -5
+  },
+  {
+    "id": "C127",
+    "topic": "News",
+    "history": [
+      308,
+      97,
+      256
+    ],
+    "subs": 66700,
+    "cost": 92000,
+    "flag": false,
+    "pred": 261,
+    "low": 34,
+    "high": 1951,
+    "trend": -10
+  },
+  {
+    "id": "C128",
+    "topic": "Film",
+    "history": [
+      4644,
+      56100,
+      7664
+    ],
+    "subs": 1950000,
+    "cost": 254000,
+    "flag": true,
+    "pred": 6993,
+    "low": 938,
+    "high": 52074,
+    "trend": 10
+  },
+  {
+    "id": "C129",
+    "topic": "Education",
+    "history": [
+      3177,
+      20164,
+      109006
+    ],
+    "subs": 1790000,
+    "cost": 246000,
+    "flag": true,
+    "pred": 10137,
+    "low": 1361,
+    "high": 75488,
+    "trend": 10
+  },
+  {
+    "id": "C130",
+    "topic": "News",
+    "history": [
+      6455,
+      235,
+      2196
+    ],
+    "subs": 75600,
+    "cost": 94000,
+    "flag": true,
+    "pred": 1394,
+    "low": 186,
+    "high": 10386,
+    "trend": -10
+  },
+  {
+    "id": "C131",
+    "topic": "News",
+    "history": [
+      344,
+      236,
+      29
+    ],
+    "subs": 391000,
+    "cost": 144000,
+    "flag": true,
+    "pred": 175,
+    "low": 23,
+    "high": 1310,
+    "trend": -10
+  },
+  {
+    "id": "C132",
+    "topic": "Entertainment",
+    "history": [
+      1249,
+      657,
+      642
+    ],
+    "subs": 764000,
+    "cost": 180000,
+    "flag": false,
+    "pred": 821,
+    "low": 109,
+    "high": 6118,
+    "trend": -10
+  },
+  {
+    "id": "C133",
+    "topic": "Sports",
+    "history": [
+      10980,
+      3248,
+      15707
+    ],
+    "subs": 84300,
+    "cost": 96000,
+    "flag": false,
+    "pred": 5412,
+    "low": 726,
+    "high": 40301,
+    "trend": 5
+  },
+  {
+    "id": "C134",
+    "topic": "Entertainment",
+    "history": [
+      254,
+      125,
+      88
+    ],
+    "subs": 62100,
+    "cost": 91000,
+    "flag": false,
+    "pred": 197,
+    "low": 26,
+    "high": 1476,
+    "trend": -10
+  },
+  {
+    "id": "C135",
+    "topic": "Entertainment",
+    "history": [
+      702,
+      336,
+      555
+    ],
+    "subs": 2460000,
+    "cost": 279000,
+    "flag": false,
+    "pred": 560,
+    "low": 74,
+    "high": 4180,
+    "trend": -10
+  },
+  {
+    "id": "C136",
+    "topic": "Entertainment",
+    "history": [
+      20270,
+      918,
+      929
+    ],
+    "subs": 634000,
+    "cost": 169000,
+    "flag": true,
+    "pred": 2247,
+    "low": 301,
+    "high": 16741,
+    "trend": -10
+  },
+  {
+    "id": "C137",
+    "topic": "News",
+    "history": [
+      2514,
+      4320,
+      2460
+    ],
+    "subs": 8110000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 2302,
+    "low": 308,
+    "high": 17147,
+    "trend": -10
+  },
+  {
+    "id": "C138",
+    "topic": "Music",
+    "history": [
+      5639,
+      9602,
+      6167
+    ],
+    "subs": 11900000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 4552,
+    "low": 610,
+    "high": 33902,
+    "trend": -10
+  },
+  {
+    "id": "C139",
+    "topic": "News",
+    "history": [
+      15,
+      174,
+      25
+    ],
+    "subs": 427000,
+    "cost": 148000,
+    "flag": true,
+    "pred": 68,
+    "low": 8,
+    "high": 510,
+    "trend": -10
+  },
+  {
+    "id": "C140",
+    "topic": "News",
+    "history": [
+      848,
+      6127,
+      18259
+    ],
+    "subs": 167000,
+    "cost": 113000,
+    "flag": true,
+    "pred": 3111,
+    "low": 417,
+    "high": 23174,
+    "trend": -10
+  },
+  {
+    "id": "C141",
+    "topic": "Lifestyle",
+    "history": [
+      271,
+      748,
+      487
+    ],
+    "subs": 26800,
+    "cost": 78000,
+    "flag": false,
+    "pred": 497,
+    "low": 66,
+    "high": 3705,
+    "trend": 10
+  },
+  {
+    "id": "C142",
+    "topic": "Sports",
+    "history": [
+      292,
+      5578,
+      2874
+    ],
+    "subs": 153000,
+    "cost": 111000,
+    "flag": true,
+    "pred": 1306,
+    "low": 175,
+    "high": 9734,
+    "trend": 5
+  },
+  {
+    "id": "C143",
+    "topic": "Sports",
+    "history": [
+      26274,
+      37950,
+      99267
+    ],
+    "subs": 7640000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 21669,
+    "low": 2909,
+    "high": 161353,
+    "trend": 5
+  },
+  {
+    "id": "C144",
+    "topic": "Gaming",
+    "history": [
+      6650,
+      15821,
+      8129
+    ],
+    "subs": 302000,
+    "cost": 134000,
+    "flag": false,
+    "pred": 5811,
+    "low": 780,
+    "high": 43277,
+    "trend": -5
+  },
+  {
+    "id": "C145",
+    "topic": "News",
+    "history": [
+      12406,
+      32086,
+      142622
+    ],
+    "subs": 1200000,
+    "cost": 211000,
+    "flag": true,
+    "pred": 18441,
+    "low": 2476,
+    "high": 137322,
+    "trend": -10
+  },
+  {
+    "id": "C146",
+    "topic": "News",
+    "history": [
+      4213,
+      1769,
+      24085
+    ],
+    "subs": 300000,
+    "cost": 133000,
+    "flag": true,
+    "pred": 4105,
+    "low": 550,
+    "high": 30569,
+    "trend": -10
+  },
+  {
+    "id": "C147",
+    "topic": "Community",
+    "history": [
+      131,
+      87,
+      7379
+    ],
+    "subs": 283000,
+    "cost": 131000,
+    "flag": true,
+    "pred": 547,
+    "low": 73,
+    "high": 4078,
+    "trend": -10
+  },
+  {
+    "id": "C148",
+    "topic": "Education",
+    "history": [
+      2797,
+      321,
+      2719
+    ],
+    "subs": 3380000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 1246,
+    "low": 166,
+    "high": 9284,
+    "trend": 10
+  },
+  {
+    "id": "C149",
+    "topic": "Entertainment",
+    "history": [
+      3405,
+      4890,
+      7725
+    ],
+    "subs": 64200,
+    "cost": 91000,
+    "flag": false,
+    "pred": 3555,
+    "low": 477,
+    "high": 26477,
+    "trend": -10
+  },
+  {
+    "id": "C150",
+    "topic": "Autos",
+    "history": [
+      991,
+      1026,
+      1029
+    ],
+    "subs": 163000,
+    "cost": 113000,
+    "flag": false,
+    "pred": 971,
+    "low": 130,
+    "high": 7238,
+    "trend": -10
+  },
+  {
+    "id": "C151",
+    "topic": "Entertainment",
+    "history": [
+      856,
+      37035,
+      1107
+    ],
+    "subs": 633000,
+    "cost": 169000,
+    "flag": true,
+    "pred": 2287,
+    "low": 306,
+    "high": 17034,
+    "trend": -10
+  },
+  {
+    "id": "C152",
+    "topic": "Education",
+    "history": [
+      1289,
+      1425,
+      2763
+    ],
+    "subs": 93100,
+    "cost": 99000,
+    "flag": false,
+    "pred": 1508,
+    "low": 202,
+    "high": 11236,
+    "trend": 10
+  },
+  {
+    "id": "C153",
+    "topic": "News",
+    "history": [
+      492,
+      659,
+      141
+    ],
+    "subs": 350000,
+    "cost": 140000,
+    "flag": false,
+    "pred": 395,
+    "low": 52,
+    "high": 2945,
+    "trend": -10
+  },
+  {
+    "id": "C154",
+    "topic": "Entertainment",
+    "history": [
+      392,
+      424,
+      10934
+    ],
+    "subs": 144000,
+    "cost": 109000,
+    "flag": true,
+    "pred": 1219,
+    "low": 163,
+    "high": 9085,
+    "trend": -10
+  },
+  {
+    "id": "C155",
+    "topic": "Entertainment",
+    "history": [
+      510,
+      151,
+      203
+    ],
+    "subs": 2100000,
+    "cost": 262000,
+    "flag": false,
+    "pred": 321,
+    "low": 42,
+    "high": 2396,
+    "trend": -10
+  },
+  {
+    "id": "C156",
+    "topic": "Sports",
+    "history": [
+      5128,
+      3038,
+      14620
+    ],
+    "subs": 117000,
+    "cost": 104000,
+    "flag": false,
+    "pred": 4291,
+    "low": 575,
+    "high": 31957,
+    "trend": 5
+  },
+  {
+    "id": "C157",
+    "topic": "Music",
+    "history": [
+      1497,
+      689,
+      1490
+    ],
+    "subs": 1750000,
+    "cost": 244000,
+    "flag": false,
+    "pred": 1086,
+    "low": 145,
+    "high": 8094,
+    "trend": -10
+  },
+  {
+    "id": "C158",
+    "topic": "Sports",
+    "history": [
+      221,
+      85,
+      131
+    ],
+    "subs": 230000,
+    "cost": 124000,
+    "flag": false,
+    "pred": 193,
+    "low": 25,
+    "high": 1444,
+    "trend": 5
+  },
+  {
+    "id": "C159",
+    "topic": "Entertainment",
+    "history": [
+      1201,
+      3632,
+      177
+    ],
+    "subs": 1360000,
+    "cost": 222000,
+    "flag": true,
+    "pred": 809,
+    "low": 108,
+    "high": 6031,
+    "trend": -10
+  },
+  {
+    "id": "C160",
+    "topic": "Sports",
+    "history": [
+      3789,
+      2995,
+      577
+    ],
+    "subs": 4540000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 1504,
+    "low": 201,
+    "high": 11204,
+    "trend": 5
+  },
+  {
+    "id": "C161",
+    "topic": "Sports",
+    "history": [
+      481,
+      2045,
+      7557
+    ],
+    "subs": 101000,
+    "cost": 100000,
+    "flag": true,
+    "pred": 1607,
+    "low": 215,
+    "high": 11972,
+    "trend": 5
+  },
+  {
+    "id": "C162",
+    "topic": "Music",
+    "history": [
+      99,
+      16,
+      24
+    ],
+    "subs": 43900,
+    "cost": 85000,
+    "flag": true,
+    "pred": 65,
+    "low": 8,
+    "high": 489,
+    "trend": -10
+  },
+  {
+    "id": "C163",
+    "topic": "News",
+    "history": [
+      498,
+      297,
+      182
+    ],
+    "subs": 197000,
+    "cost": 118000,
+    "flag": false,
+    "pred": 360,
+    "low": 47,
+    "high": 2685,
+    "trend": -10
+  },
+  {
+    "id": "C164",
+    "topic": "Sports",
+    "history": [
+      48515,
+      21285,
+      19985
+    ],
+    "subs": 1480000,
+    "cost": 229000,
+    "flag": false,
+    "pred": 14335,
+    "low": 1924,
+    "high": 106749,
+    "trend": 5
+  },
+  {
+    "id": "C165",
+    "topic": "Entertainment",
+    "history": [
+      2879,
+      4761,
+      1312
+    ],
+    "subs": 5450000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 2008,
+    "low": 269,
+    "high": 14959,
+    "trend": -10
+  },
+  {
+    "id": "C166",
+    "topic": "Entertainment",
+    "history": [
+      550,
+      497,
+      779
+    ],
+    "subs": 256000,
+    "cost": 127000,
+    "flag": false,
+    "pred": 639,
+    "low": 85,
+    "high": 4761,
+    "trend": -10
+  },
+  {
+    "id": "C167",
+    "topic": "Entertainment",
+    "history": [
+      70513,
+      37249,
+      78144
+    ],
+    "subs": 1260000,
+    "cost": 215000,
+    "flag": false,
+    "pred": 26374,
+    "low": 3541,
+    "high": 196392,
+    "trend": -10
+  },
+  {
+    "id": "C168",
+    "topic": "Gaming",
+    "history": [
+      5075,
+      1810,
+      2095
+    ],
+    "subs": 33900,
+    "cost": 81000,
+    "flag": false,
+    "pred": 2188,
+    "low": 293,
+    "high": 16298,
+    "trend": -5
+  },
+  {
+    "id": "C169",
+    "topic": "Gaming",
+    "history": [
+      40910,
+      41924,
+      32758
+    ],
+    "subs": 902000,
+    "cost": 191000,
+    "flag": false,
+    "pred": 18267,
+    "low": 2452,
+    "high": 136024,
+    "trend": -5
+  },
+  {
+    "id": "C170",
+    "topic": "Entertainment",
+    "history": [
+      51272,
+      37991,
+      43519
+    ],
+    "subs": 1970000,
+    "cost": 256000,
+    "flag": false,
+    "pred": 20719,
+    "low": 2782,
+    "high": 154280,
+    "trend": -10
+  },
+  {
+    "id": "C171",
+    "topic": "Entertainment",
+    "history": [
+      1083,
+      796,
+      4051
+    ],
+    "subs": 118000,
+    "cost": 104000,
+    "flag": true,
+    "pred": 1395,
+    "low": 186,
+    "high": 10392,
+    "trend": -10
+  },
+  {
+    "id": "C172",
+    "topic": "Sports",
+    "history": [
+      1918,
+      2370,
+      671
+    ],
+    "subs": 39000,
+    "cost": 83000,
+    "flag": false,
+    "pred": 1239,
+    "low": 166,
+    "high": 9232,
+    "trend": 5
+  },
+  {
+    "id": "C173",
+    "topic": "News",
+    "history": [
+      274,
+      510,
+      701
+    ],
+    "subs": 47600,
+    "cost": 86000,
+    "flag": false,
+    "pred": 504,
+    "low": 67,
+    "high": 3759,
+    "trend": -10
+  },
+  {
+    "id": "C174",
+    "topic": "Gaming",
+    "history": [
+      7542,
+      12464,
+      10298
+    ],
+    "subs": 4770000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 6050,
+    "low": 812,
+    "high": 45052,
+    "trend": -5
+  },
+  {
+    "id": "C175",
+    "topic": "Film",
+    "history": [
+      23249,
+      40740,
+      8118
+    ],
+    "subs": 21300000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 10194,
+    "low": 1368,
+    "high": 75914,
+    "trend": 10
+  },
+  {
+    "id": "C176",
+    "topic": "Gaming",
+    "history": [
+      1663,
+      2036,
+      3866
+    ],
+    "subs": 855000,
+    "cost": 187000,
+    "flag": false,
+    "pred": 1939,
+    "low": 260,
+    "high": 14443,
+    "trend": -5
+  },
+  {
+    "id": "C177",
+    "topic": "Entertainment",
+    "history": [
+      1073,
+      157,
+      1288
+    ],
+    "subs": 133000,
+    "cost": 107000,
+    "flag": true,
+    "pred": 649,
+    "low": 86,
+    "high": 4843,
+    "trend": -10
+  },
+  {
+    "id": "C178",
+    "topic": "Entertainment",
+    "history": [
+      50,
+      37,
+      19
+    ],
+    "subs": 26200,
+    "cost": 78000,
+    "flag": false,
+    "pred": 60,
+    "low": 7,
+    "high": 451,
+    "trend": -10
+  },
+  {
+    "id": "C179",
+    "topic": "Comedy",
+    "history": [
+      13554,
+      82660,
+      11365
+    ],
+    "subs": 243000,
+    "cost": 125000,
+    "flag": true,
+    "pred": 11744,
+    "low": 1576,
+    "high": 87457,
+    "trend": -10
+  },
+  {
+    "id": "C180",
+    "topic": "News",
+    "history": [
+      8208,
+      52318,
+      21138
+    ],
+    "subs": 876000,
+    "cost": 189000,
+    "flag": true,
+    "pred": 10606,
+    "low": 1423,
+    "high": 78978,
+    "trend": -10
+  },
+  {
+    "id": "C181",
+    "topic": "Music",
+    "history": [
+      15445,
+      4922,
+      38599
+    ],
+    "subs": 3040000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 8576,
+    "low": 1151,
+    "high": 63862,
+    "trend": -10
+  },
+  {
+    "id": "C182",
+    "topic": "Entertainment",
+    "history": [
+      28968,
+      24869,
+      20096
+    ],
+    "subs": 413000,
+    "cost": 147000,
+    "flag": false,
+    "pred": 12726,
+    "low": 1708,
+    "high": 94764,
+    "trend": -10
+  },
+  {
+    "id": "C183",
+    "topic": "Gaming",
+    "history": [
+      7214,
+      3676,
+      7491
+    ],
+    "subs": 367000,
+    "cost": 142000,
+    "flag": false,
+    "pred": 4039,
+    "low": 542,
+    "high": 30084,
+    "trend": -5
+  },
+  {
+    "id": "C184",
+    "topic": "News",
+    "history": [
+      53682,
+      14970,
+      985
+    ],
+    "subs": 815000,
+    "cost": 184000,
+    "flag": true,
+    "pred": 5405,
+    "low": 725,
+    "high": 40256,
+    "trend": -10
+  },
+  {
+    "id": "C185",
+    "topic": "Autos",
+    "history": [
+      17922,
+      1230,
+      1332
+    ],
+    "subs": 7260000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 2562,
+    "low": 343,
+    "high": 19086,
+    "trend": -10
+  },
+  {
+    "id": "C186",
+    "topic": "Entertainment",
+    "history": [
+      2254,
+      1521,
+      460
+    ],
+    "subs": 289000,
+    "cost": 132000,
+    "flag": false,
+    "pred": 1047,
+    "low": 140,
+    "high": 7799,
+    "trend": -10
+  },
+  {
+    "id": "C187",
+    "topic": "News",
+    "history": [
+      22,
+      45,
+      442
+    ],
+    "subs": 927000,
+    "cost": 193000,
+    "flag": true,
+    "pred": 123,
+    "low": 16,
+    "high": 926,
+    "trend": -10
+  },
+  {
+    "id": "C188",
+    "topic": "Education",
+    "history": [
+      1089,
+      820,
+      1160
+    ],
+    "subs": 188000,
+    "cost": 117000,
+    "flag": false,
+    "pred": 974,
+    "low": 130,
+    "high": 7257,
+    "trend": 10
+  },
+  {
+    "id": "C189",
+    "topic": "News",
+    "history": [
+      83,
+      50,
+      71
+    ],
+    "subs": 71900,
+    "cost": 93000,
+    "flag": false,
+    "pred": 108,
+    "low": 14,
+    "high": 810,
+    "trend": -10
+  },
+  {
+    "id": "C190",
+    "topic": "Entertainment",
+    "history": [
+      64135,
+      26109,
+      20744
+    ],
+    "subs": 1140000,
+    "cost": 208000,
+    "flag": false,
+    "pred": 16422,
+    "low": 2205,
+    "high": 122289,
+    "trend": -10
+  },
+  {
+    "id": "C191",
+    "topic": "Music",
+    "history": [
+      431,
+      107,
+      210
+    ],
+    "subs": 113000,
+    "cost": 103000,
+    "flag": false,
+    "pred": 281,
+    "low": 37,
+    "high": 2102,
+    "trend": -10
+  },
+  {
+    "id": "C192",
+    "topic": "Sports",
+    "history": [
+      38878,
+      55655,
+      12390
+    ],
+    "subs": 323000,
+    "cost": 136000,
+    "flag": false,
+    "pred": 14302,
+    "low": 1920,
+    "high": 106500,
+    "trend": 5
+  },
+  {
+    "id": "C193",
+    "topic": "Entertainment",
+    "history": [
+      23,
+      14,
+      38
+    ],
+    "subs": 42900,
+    "cost": 85000,
+    "flag": false,
+    "pred": 47,
+    "low": 5,
+    "high": 354,
+    "trend": -10
+  },
+  {
+    "id": "C194",
+    "topic": "News",
+    "history": [
+      2239,
+      158344,
+      6144
+    ],
+    "subs": 2700000,
+    "cost": 290000,
+    "flag": true,
+    "pred": 6803,
+    "low": 913,
+    "high": 50664,
+    "trend": -10
+  },
+  {
+    "id": "C195",
+    "topic": "Music",
+    "history": [
+      1930,
+      1131,
+      1956
+    ],
+    "subs": 1790000,
+    "cost": 246000,
+    "flag": false,
+    "pred": 1429,
+    "low": 191,
+    "high": 10646,
+    "trend": -10
+  },
+  {
+    "id": "C196",
+    "topic": "Lifestyle",
+    "history": [
+      658,
+      1568,
+      724
+    ],
+    "subs": 344000,
+    "cost": 139000,
+    "flag": false,
+    "pred": 868,
+    "low": 116,
+    "high": 6472,
+    "trend": 10
+  },
+  {
+    "id": "C197",
+    "topic": "Lifestyle",
+    "history": [
+      5327,
+      4579,
+      326
+    ],
+    "subs": 1020000,
+    "cost": 199000,
+    "flag": true,
+    "pred": 1520,
+    "low": 203,
+    "high": 11327,
+    "trend": 10
+  },
+  {
+    "id": "C198",
+    "topic": "Autos",
+    "history": [
+      427,
+      393,
+      1506
+    ],
+    "subs": 57600,
+    "cost": 89000,
+    "flag": false,
+    "pred": 684,
+    "low": 91,
+    "high": 5099,
+    "trend": -10
+  },
+  {
+    "id": "C199",
+    "topic": "Gaming",
+    "history": [
+      1312,
+      13718,
+      9436
+    ],
+    "subs": 106000,
+    "cost": 102000,
+    "flag": true,
+    "pred": 3514,
+    "low": 471,
+    "high": 26174,
+    "trend": -5
+  },
+  {
+    "id": "C200",
+    "topic": "Entertainment",
+    "history": [
+      2120,
+      848,
+      625
+    ],
+    "subs": 1140000,
+    "cost": 208000,
+    "flag": false,
+    "pred": 1003,
+    "low": 134,
+    "high": 7475,
+    "trend": -10
+  },
+  {
+    "id": "C201",
+    "topic": "Lifestyle",
+    "history": [
+      1243,
+      428,
+      269
+    ],
+    "subs": 106000,
+    "cost": 102000,
+    "flag": false,
+    "pred": 573,
+    "low": 76,
+    "high": 4277,
+    "trend": 10
+  },
+  {
+    "id": "C202",
+    "topic": "Sports",
+    "history": [
+      1186,
+      623269,
+      18528
+    ],
+    "subs": 4710000,
+    "cost": 300000,
+    "flag": true,
+    "pred": 10340,
+    "low": 1388,
+    "high": 76997,
+    "trend": 5
+  },
+  {
+    "id": "C203",
+    "topic": "Sports",
+    "history": [
+      1821,
+      13510,
+      58744
+    ],
+    "subs": 887000,
+    "cost": 190000,
+    "flag": true,
+    "pred": 6546,
+    "low": 878,
+    "high": 48751,
+    "trend": 5
+  },
+  {
+    "id": "C204",
+    "topic": "Lifestyle",
+    "history": [
+      1716,
+      3597,
+      1141
+    ],
+    "subs": 251000,
+    "cost": 127000,
+    "flag": false,
+    "pred": 1574,
+    "low": 210,
+    "high": 11724,
+    "trend": 10
+  },
+  {
+    "id": "C205",
+    "topic": "Gaming",
+    "history": [
+      754,
+      203,
+      439
+    ],
+    "subs": 55700,
+    "cost": 89000,
+    "flag": false,
+    "pred": 473,
+    "low": 63,
+    "high": 3528,
+    "trend": -5
+  },
+  {
+    "id": "C206",
+    "topic": "News",
+    "history": [
+      187,
+      176,
+      250
+    ],
+    "subs": 120000,
+    "cost": 104000,
+    "flag": false,
+    "pred": 265,
+    "low": 35,
+    "high": 1978,
+    "trend": -10
+  },
+  {
+    "id": "C207",
+    "topic": "News",
+    "history": [
+      848,
+      178,
+      123
+    ],
+    "subs": 161000,
+    "cost": 112000,
+    "flag": true,
+    "pred": 336,
+    "low": 44,
+    "high": 2509,
+    "trend": -10
+  },
+  {
+    "id": "C208",
+    "topic": "Music",
+    "history": [
+      521,
+      1153,
+      632
+    ],
+    "subs": 3620000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 723,
+    "low": 96,
+    "high": 5392,
+    "trend": -10
+  },
+  {
+    "id": "C209",
+    "topic": "News",
+    "history": [
+      6409,
+      107748,
+      1929
+    ],
+    "subs": 379000,
+    "cost": 143000,
+    "flag": true,
+    "pred": 5980,
+    "low": 802,
+    "high": 44535,
+    "trend": -10
+  },
+  {
+    "id": "C210",
+    "topic": "Style",
+    "history": [
+      2410,
+      8652,
+      1769
+    ],
+    "subs": 7660000,
+    "cost": 300000,
+    "flag": false,
+    "pred": 2440,
+    "low": 327,
+    "high": 18172,
+    "trend": -4
+  },
+  {
+    "id": "C211",
+    "topic": "News",
+    "history": [
+      814,
+      3704,
+      531
+    ],
+    "subs": 180000,
+    "cost": 116000,
+    "flag": true,
+    "pred": 1035,
+    "low": 138,
+    "high": 7711,
+    "trend": -10
+  },
+  {
+    "id": "C212",
+    "topic": "Entertainment",
+    "history": [
+      10723,
+      11187,
+      2206
+    ],
+    "subs": 197000,
+    "cost": 118000,
+    "flag": true,
+    "pred": 4067,
+    "low": 545,
+    "high": 30287,
+    "trend": -10
+  },
+  {
+    "id": "C213",
+    "topic": "Entertainment",
+    "history": [
+      9285,
+      3102,
+      2926
+    ],
+    "subs": 189000,
+    "cost": 117000,
+    "flag": false,
+    "pred": 3267,
+    "low": 438,
+    "high": 24333,
+    "trend": -10
+  },
+  {
+    "id": "C214",
+    "topic": "Sports",
+    "history": [
+      2747,
+      4913,
+      2467
+    ],
+    "subs": 687000,
+    "cost": 173000,
+    "flag": false,
+    "pred": 2432,
+    "low": 326,
+    "high": 18117,
+    "trend": 5
+  }
+]

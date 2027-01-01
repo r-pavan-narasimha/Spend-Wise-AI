@@ -1,0 +1,5 @@
+SpendWise AI | EnCode Round 1 | Local review copy
+
+Extract the full archive. Open SpendWiseAI/README.md for setup and evaluation. On the prepared Windows machine run SpendWiseAI/Start.cmd and visit http://127.0.0.1:8187.
+
+The PDF and captioned MP4 are at the archive root. No external publication was authorized. GitHub and hosted prototype URLs remain required before submission.
